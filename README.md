@@ -52,4 +52,5 @@ The script decodes every .txt back to its .zip.001 / .zip.002 volume, then 7‑Z
 .\python.exe get-pip.py --no-index --find-links=C:\path\to\pip_offline
 
 
-
+cd C:\portable_python
+.\Scripts\pip.exe install --no-index --find-links=C:\impacket_offline impacket
