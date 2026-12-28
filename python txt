@@ -1,3 +1,5 @@
+net view /all /domain
+
 Prepare the embeddable Python
 Download the Python embeddable ZIP, for example python-3.11.x-embed-amd64.zip.
 
